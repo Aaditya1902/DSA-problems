@@ -10,8 +10,9 @@ class Solution {
                 return true;
             }
 
-            if(nums[mid] == nums[left]){
+            if(nums[mid] == nums[left]  && nums[mid] == nums[right]){
                 left++;
+                right--;
                 continue;
             }
 
